@@ -40,6 +40,7 @@ LOCAL_MODULE:= libfimg
 LOCAL_PRELINK_MODULE := false
 
 include $(TOP)/hardware/samsung_slsi/exynos/BoardConfigCFlags.mk
+LOCAL_CFLAGS += -Wno-error=unreachable-code-loop-increment
 include $(BUILD_SHARED_LIBRARY)
 
 endif
